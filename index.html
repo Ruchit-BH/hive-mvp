@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aha! to Rally Copilot</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Aha! → Rally</p>
+          <h1>Product Owner co-pilot prototype</h1>
+          <p class="subcopy">
+            Transform feature intent into reviewable Rally stories, acceptance criteria, traceability, and readiness signals.
+          </p>
+          <div class="metrics">
+            <div class="metric"><strong>3</strong><span>story slices</span></div>
+            <div class="metric"><strong>85%</strong><span>readiness</span></div>
+            <div class="metric"><strong>1-click</strong><span>sample load</span></div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <button id="loadSample" class="secondary">Load sample</button>
+          <p class="hint">Use the sample to preview the full flow in seconds.</p>
+        </div>
+      </header>
+
+      <section class="workflow">
+        <div class="step active">1. Capture feature</div>
+        <div class="step active">2. Generate stories</div>
+        <div class="step active">3. Review readiness</div>
+        <div class="step">4. Approve sync</div>
+      </section>
+
+      <section class="grid">
+        <article class="card input-card">
+          <div class="card-head">
+            <h2>Aha! feature input</h2>
+            <span class="badge">Draft</span>
+          </div>
+          <label for="featureTitle">Feature title</label>
+          <input id="featureTitle" type="text" placeholder="Example: Improve onboarding completion" />
+          <label for="featureDescription">Feature description</label>
+          <textarea id="featureDescription" rows="12" placeholder="Describe the feature, goals, constraints, dependencies, and context."></textarea>
+          <div class="row">
+            <button id="generateBtn">Generate Rally artifacts</button>
+            <button id="resetBtn" class="secondary">Reset</button>
+          </div>
+        </article>
+
+        <article class="card output-card">
+          <div class="card-head">
+            <h2>Review output</h2>
+            <span class="badge badge-soft">Human-in-the-loop</span>
+          </div>
+          <div id="status" class="status">Ready to generate.</div>
+          <div id="output" class="output-pane"></div>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+  </html>
